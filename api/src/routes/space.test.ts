@@ -50,6 +50,12 @@ function futureTuesday(): string {
   while (d.getUTCDay() !== 2) d.setUTCDate(d.getUTCDate() + 1);
   return d.toISOString().slice(0, 10);
 }
+function futureVisitDate(): string {
+  /* Guest passes reject a past visit date with 400, so a fixed date
+   * ages out the same way the booking date did (2026-12-01 did on
+   * 2026-12-02). Always seven days out in Toronto. */
+  return torontoDateString(new Date(Date.now() + 7 * 86400000));
+}
 function torontoOffsetAt(instant: Date): number {
   const parts = TORONTO_FMT.formatToParts(instant);
   const get = (t: string) => Number(parts.find((p) => p.type === t)?.value || 0);
@@ -292,7 +298,7 @@ describe("guest passes", () => {
   it("creates a pass with an HMAC only, never the code", async () => {
     const { env, cookie } = spaceEnv();
     const res = await postJSON(app, "/guests", {
-      guest_first_name: "Alex", guest_last_initial: "B", visit_date: "2026-12-01",
+      guest_first_name: "Alex", guest_last_initial: "B", visit_date: futureVisitDate(),
     }, env, cookie);
     const body: any = await res.json();
     expect(res.status).toBe(200);
@@ -306,18 +312,18 @@ describe("guest passes", () => {
   it("rejects a bad initial and a third guest that day", async () => {
     const { env, cookie } = spaceEnv();
     const bad = await postJSON(app, "/guests", {
-      guest_first_name: "Alex", guest_last_initial: "Be", visit_date: "2026-12-01",
+      guest_first_name: "Alex", guest_last_initial: "Be", visit_date: futureVisitDate(),
     }, env, cookie);
     expect(bad.status).toBe(400);
     const { env: env2, cookie: cookie2 } = spaceEnv({ guestLive: 2 });
     const third = await postJSON(app, "/guests", {
-      guest_first_name: "Sam", guest_last_initial: "T", visit_date: "2026-12-01",
+      guest_first_name: "Sam", guest_last_initial: "T", visit_date: futureVisitDate(),
     }, env2, cookie2);
     expect(third.status).toBe(409);
   });
 
   it("lists my passes without codes and revokes my own", async () => {
-    const passes = [{ id: "gp-1", guest_first_name: "Alex", guest_last_initial: "B", visit_date: "2026-12-01", status: "issued" }];
+    const passes = [{ id: "gp-1", guest_first_name: "Alex", guest_last_initial: "B", visit_date: futureVisitDate(), status: "issued" }];
     const { env, cookie } = spaceEnv({ guestList: passes, guestById: { "gp-1": { id: "gp-1", host_user_id: "member-1", status: "issued" } } });
     const list: any = await (await get(env, cookie, "/guests/mine")).json();
     expect(list.passes).toHaveLength(1);
@@ -343,7 +349,7 @@ describe("guest passes", () => {
     const body: any = await res.json();
     expect(res.status).toBe(200);
     expect(body.pass.status).toBe("checked_in");
-    const { env: env3 } = spaceEnv({ passRow: { ...checked, visit_date: "2026-12-01" } });
+    const { env: env3 } = spaceEnv({ passRow: { ...checked, visit_date: futureVisitDate() } });
     const wrongDay = await postJSON(app, "/guests/checkin", { code: "ABCD-EFGH-IJKL" }, env3);
     expect(wrongDay.status).toBe(409);
     expect((await wrongDay.json()).error).toBe("The pass works on its visit date only.");
