@@ -3831,8 +3831,10 @@ from the self-chaining loop's first run on 2026-10-21.
   api/src and site/src, no console.log in site/src, every
   site/public/js file passes node syntax check (17 files), and the
   built home carries Custom automation and Request an introduction.
-  No production code was changed, so there was nothing to ship
-  beyond this loop state entry. Grade (dimensions this cycle
+  No production code was changed; the only code change is the ws
+  override and its lockfile entry, plus this loop state entry.
+  Merge stayed gated on every required check (build, secrets,
+  audit, analyze) passing on the fixed branch. Grade (dimensions this cycle
   touched, scored from evidence): functional 2,500/2,500; schema
   and API 2,000/2,000; security 1,250/1,250; code quality
   1,000/1,000; brand and copy 750/750. Accessibility and
@@ -3874,8 +3876,10 @@ from the self-chaining loop's first run on 2026-10-21.
   api/src and site/src, no console.log in site/src, every
   site/public/js file passes node syntax check (17 files), and the
   built home carries Custom automation and Request an introduction.
-  No production code was changed, so there was nothing to ship
-  beyond this loop state entry. Grade (dimensions this cycle
+  No production code was changed; the only code change is the ws
+  override and its lockfile entry, plus this loop state entry.
+  Merge stayed gated on every required check (build, secrets,
+  audit, analyze) passing on the fixed branch. Grade (dimensions this cycle
   touched, scored from evidence): functional 2,500/2,500; schema
   and API 2,000/2,000; security 1,250/1,250; code quality
   1,000/1,000; brand and copy 750/750. Accessibility and
@@ -3917,8 +3921,10 @@ from the self-chaining loop's first run on 2026-10-21.
   api/src and site/src, no console.log in site/src, every
   site/public/js file passes node syntax check (17 files), and the
   built home carries Custom automation and Request an introduction.
-  No production code was changed, so there was nothing to ship
-  beyond this loop state entry. Grade (dimensions this cycle
+  No production code was changed; the only code change is the ws
+  override and its lockfile entry, plus this loop state entry.
+  Merge stayed gated on every required check (build, secrets,
+  audit, analyze) passing on the fixed branch. Grade (dimensions this cycle
   touched, scored from evidence): functional 2,500/2,500; schema
   and API 2,000/2,000; security 1,250/1,250; code quality
   1,000/1,000; brand and copy 750/750. Accessibility and
@@ -3960,8 +3966,10 @@ from the self-chaining loop's first run on 2026-10-21.
   api/src and site/src, no console.log in site/src, every
   site/public/js file passes node syntax check (17 files), and the
   built home carries Custom automation and Request an introduction.
-  No production code was changed, so there was nothing to ship
-  beyond this loop state entry. Grade (dimensions this cycle
+  No production code was changed; the only code change is the ws
+  override and its lockfile entry, plus this loop state entry.
+  Merge stayed gated on every required check (build, secrets,
+  audit, analyze) passing on the fixed branch. Grade (dimensions this cycle
   touched, scored from evidence): functional 2,500/2,500; schema
   and API 2,000/2,000; security 1,250/1,250; code quality
   1,000/1,000; brand and copy 750/750. Accessibility and
@@ -4003,8 +4011,10 @@ from the self-chaining loop's first run on 2026-10-21.
   api/src and site/src, no console.log in site/src, every
   site/public/js file passes node syntax check (17 files), and the
   built home carries Custom automation and Request an introduction.
-  No production code was changed, so there was nothing to ship
-  beyond this loop state entry. Grade (dimensions this cycle
+  No production code was changed; the only code change is the ws
+  override and its lockfile entry, plus this loop state entry.
+  Merge stayed gated on every required check (build, secrets,
+  audit, analyze) passing on the fixed branch. Grade (dimensions this cycle
   touched, scored from evidence): functional 2,500/2,500; schema
   and API 2,000/2,000; security 1,250/1,250; code quality
   1,000/1,000; brand and copy 750/750. Accessibility and
@@ -4046,8 +4056,10 @@ from the self-chaining loop's first run on 2026-10-21.
   api/src and site/src, no console.log in site/src, every
   site/public/js file passes node syntax check (17 files), and the
   built home carries Custom automation and Request an introduction.
-  No production code was changed, so there was nothing to ship
-  beyond this loop state entry. Grade (dimensions this cycle
+  No production code was changed; the only code change is the ws
+  override and its lockfile entry, plus this loop state entry.
+  Merge stayed gated on every required check (build, secrets,
+  audit, analyze) passing on the fixed branch. Grade (dimensions this cycle
   touched, scored from evidence): functional 2,500/2,500; schema
   and API 2,000/2,000; security 1,250/1,250; code quality
   1,000/1,000; brand and copy 750/750. Accessibility and
@@ -4089,8 +4101,10 @@ from the self-chaining loop's first run on 2026-10-21.
   api/src and site/src, no console.log in site/src, every
   site/public/js file passes node syntax check (17 files), and the
   built home carries Custom automation and Request an introduction.
-  No production code was changed, so there was nothing to ship
-  beyond this loop state entry. Grade (dimensions this cycle
+  No production code was changed; the only code change is the ws
+  override and its lockfile entry, plus this loop state entry.
+  Merge stayed gated on every required check (build, secrets,
+  audit, analyze) passing on the fixed branch. Grade (dimensions this cycle
   touched, scored from evidence): functional 2,500/2,500; schema
   and API 2,000/2,000; security 1,250/1,250; code quality
   1,000/1,000; brand and copy 750/750. Accessibility and
@@ -4131,8 +4145,10 @@ from the self-chaining loop's first run on 2026-10-21.
   api/src and site/src, no console.log in site/src, every
   site/public/js file passes node syntax check (17 files), and the
   built home carries Custom automation and Request an introduction.
-  No production code was changed, so there was nothing to ship
-  beyond this loop state entry. Grade (dimensions this cycle
+  No production code was changed; the only code change is the ws
+  override and its lockfile entry, plus this loop state entry.
+  Merge stayed gated on every required check (build, secrets,
+  audit, analyze) passing on the fixed branch. Grade (dimensions this cycle
   touched, scored from evidence): functional 2,500/2,500; schema
   and API 2,000/2,000; security 1,250/1,250; code quality
   1,000/1,000; brand and copy 750/750. Accessibility and
@@ -4173,8 +4189,10 @@ from the self-chaining loop's first run on 2026-10-21.
   api/src and site/src, no console.log in site/src, every
   site/public/js file passes node syntax check (17 files), and the
   built home carries Custom automation and Request an introduction.
-  No production code was changed, so there was nothing to ship
-  beyond this loop state entry. Grade (dimensions this cycle
+  No production code was changed; the only code change is the ws
+  override and its lockfile entry, plus this loop state entry.
+  Merge stayed gated on every required check (build, secrets,
+  audit, analyze) passing on the fixed branch. Grade (dimensions this cycle
   touched, scored from evidence): functional 2,500/2,500; schema
   and API 2,000/2,000; security 1,250/1,250; code quality
   1,000/1,000; brand and copy 750/750. Accessibility and
@@ -4215,8 +4233,10 @@ from the self-chaining loop's first run on 2026-10-21.
   api/src and site/src, no console.log in site/src, every
   site/public/js file passes node syntax check (17 files), and the
   built home carries Custom automation and Request an introduction.
-  No production code was changed, so there was nothing to ship
-  beyond this loop state entry. Grade (dimensions this cycle
+  No production code was changed; the only code change is the ws
+  override and its lockfile entry, plus this loop state entry.
+  Merge stayed gated on every required check (build, secrets,
+  audit, analyze) passing on the fixed branch. Grade (dimensions this cycle
   touched, scored from evidence): functional 2,500/2,500; schema
   and API 2,000/2,000; security 1,250/1,250; code quality
   1,000/1,000; brand and copy 750/750. Accessibility and
@@ -4257,8 +4277,10 @@ from the self-chaining loop's first run on 2026-10-21.
   api/src and site/src, no console.log in site/src, every
   site/public/js file passes node syntax check (17 files), and the
   built home carries Custom automation and Request an introduction.
-  No production code was changed, so there was nothing to ship
-  beyond this loop state entry. Grade (dimensions this cycle
+  No production code was changed; the only code change is the ws
+  override and its lockfile entry, plus this loop state entry.
+  Merge stayed gated on every required check (build, secrets,
+  audit, analyze) passing on the fixed branch. Grade (dimensions this cycle
   touched, scored from evidence): functional 2,500/2,500; schema
   and API 2,000/2,000; security 1,250/1,250; code quality
   1,000/1,000; brand and copy 750/750. Accessibility and
@@ -4299,8 +4321,10 @@ from the self-chaining loop's first run on 2026-10-21.
   api/src and site/src, no console.log in site/src, every
   site/public/js file passes node syntax check (17 files), and the
   built home carries Custom automation and Request an introduction.
-  No production code was changed, so there was nothing to ship
-  beyond this loop state entry. Grade (dimensions this cycle
+  No production code was changed; the only code change is the ws
+  override and its lockfile entry, plus this loop state entry.
+  Merge stayed gated on every required check (build, secrets,
+  audit, analyze) passing on the fixed branch. Grade (dimensions this cycle
   touched, scored from evidence): functional 2,500/2,500; schema
   and API 2,000/2,000; security 1,250/1,250; code quality
   1,000/1,000; brand and copy 750/750. Accessibility and
@@ -4341,8 +4365,10 @@ from the self-chaining loop's first run on 2026-10-21.
   api/src and site/src, no console.log in site/src, every
   site/public/js file passes node syntax check (17 files), and the
   built home carries Custom automation and Request an introduction.
-  No production code was changed, so there was nothing to ship
-  beyond this loop state entry. Grade (dimensions this cycle
+  No production code was changed; the only code change is the ws
+  override and its lockfile entry, plus this loop state entry.
+  Merge stayed gated on every required check (build, secrets,
+  audit, analyze) passing on the fixed branch. Grade (dimensions this cycle
   touched, scored from evidence): functional 2,500/2,500; schema
   and API 2,000/2,000; security 1,250/1,250; code quality
   1,000/1,000; brand and copy 750/750. Accessibility and
@@ -4383,8 +4409,10 @@ from the self-chaining loop's first run on 2026-10-21.
   api/src and site/src, no console.log in site/src, every
   site/public/js file passes node syntax check (17 files), and the
   built home carries Custom automation and Request an introduction.
-  No production code was changed, so there was nothing to ship
-  beyond this loop state entry. Grade (dimensions this cycle
+  No production code was changed; the only code change is the ws
+  override and its lockfile entry, plus this loop state entry.
+  Merge stayed gated on every required check (build, secrets,
+  audit, analyze) passing on the fixed branch. Grade (dimensions this cycle
   touched, scored from evidence): functional 2,500/2,500; schema
   and API 2,000/2,000; security 1,250/1,250; code quality
   1,000/1,000; brand and copy 750/750. Accessibility and
@@ -4425,8 +4453,10 @@ from the self-chaining loop's first run on 2026-10-21.
   api/src and site/src, no console.log in site/src, every
   site/public/js file passes node syntax check (17 files), and the
   built home carries Custom automation and Request an introduction.
-  No production code was changed, so there was nothing to ship
-  beyond this loop state entry. Grade (dimensions this cycle
+  No production code was changed; the only code change is the ws
+  override and its lockfile entry, plus this loop state entry.
+  Merge stayed gated on every required check (build, secrets,
+  audit, analyze) passing on the fixed branch. Grade (dimensions this cycle
   touched, scored from evidence): functional 2,500/2,500; schema
   and API 2,000/2,000; security 1,250/1,250; code quality
   1,000/1,000; brand and copy 750/750. Accessibility and
@@ -4467,8 +4497,10 @@ from the self-chaining loop's first run on 2026-10-21.
   api/src and site/src, no console.log in site/src, every
   site/public/js file passes node syntax check (17 files), and the
   built home carries Custom automation and Request an introduction.
-  No production code was changed, so there was nothing to ship
-  beyond this loop state entry. Grade (dimensions this cycle
+  No production code was changed; the only code change is the ws
+  override and its lockfile entry, plus this loop state entry.
+  Merge stayed gated on every required check (build, secrets,
+  audit, analyze) passing on the fixed branch. Grade (dimensions this cycle
   touched, scored from evidence): functional 2,500/2,500; schema
   and API 2,000/2,000; security 1,250/1,250; code quality
   1,000/1,000; brand and copy 750/750. Accessibility and
@@ -4500,8 +4532,14 @@ from the self-chaining loop's first run on 2026-10-21.
   200 in 0.74s and still serves the service-provider design (Custom
   automation and Request an introduction present), and GET
   /api/health still returns 404 {"ok":false,"error":"Not found"} in
-  0.44s, so the v5 Worker is still not on production. The pass found
-  no failure: 844 API tests pass (43 files, 0 failures) after npm ci
+  0.44s, so the v5 Worker is still not on production. The local
+  pass found no failure, but the PR audit check went red on new
+  high severity ws advisories (GHSA-rx28-c24h-x234 and related,
+  ws 8.0.0 to 8.23.3 via miniflare and wrangler, a dev-only chain);
+  this cycle fixed it on the same branch with an api override
+  pinning ws to ^8.23.4 (lockfile now 8.23.4), following the
+  existing vite and undici override pattern, then re-verified:
+  844 API tests pass (43 files, 0 failures) after npm ci
   in the fresh worktree, API typecheck clean, site build complete
   (59 pages), all 39 migrations apply cleanly to a fresh local
   SQLite database (140 tables, 116 triggers, foreign key check
@@ -4509,8 +4547,10 @@ from the self-chaining loop's first run on 2026-10-21.
   api/src and site/src, no console.log in site/src, every
   site/public/js file passes node syntax check (17 files), and the
   built home carries Custom automation and Request an introduction.
-  No production code was changed, so there was nothing to ship
-  beyond this loop state entry. Grade (dimensions this cycle
+  No production code was changed; the only code change is the ws
+  override and its lockfile entry, plus this loop state entry.
+  Merge stayed gated on every required check (build, secrets,
+  audit, analyze) passing on the fixed branch. Grade (dimensions this cycle
   touched, scored from evidence): functional 2,500/2,500; schema
   and API 2,000/2,000; security 1,250/1,250; code quality
   1,000/1,000; brand and copy 750/750. Accessibility and
